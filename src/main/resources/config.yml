@@ -1,0 +1,28 @@
+# MemoryVillager Configuration
+discount-system:
+  enabled: true
+  max-discount: 50
+  trades-per-tier: 10
+  discount-per-tier: 5
+
+dialogue:
+  enabled: true
+  cooldown-seconds: 6
+  show-in-chat: true
+  show-action-bar: false
+
+moral-system:
+  enabled: true
+  warn-threshold: 10
+  block-threshold: 50
+
+storage:
+  auto-save-interval: 6000
+  database-name: memory.db
+
+messages:
+  prefix: "§6[MemoryVillager] §r"
+  no-permission: "§cYou don't have permission!"
+  look-at-villager: "§cLook at a villager first!"
+  villager-named: "§aVillager named successfully!"
+  memory-reset: "§aVillager memory reset!"

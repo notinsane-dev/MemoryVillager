@@ -1,0 +1,12 @@
+dev\insane\memoryvillager\listeners\ZombieVillagerCureListener.class
+dev\insane\memoryvillager\listeners\InteractListener.class
+dev\insane\memoryvillager\commands\VillagerCommand.class
+dev\insane\memoryvillager\models\VillagerData.class
+dev\insane\memoryvillager\util\CompatibilityUtil.class
+dev\insane\memoryvillager\util\VillagerIdentity.class
+dev\insane\memoryvillager\managers\MemoryManager.class
+dev\insane\memoryvillager\listeners\TradeListener.class
+dev\insane\memoryvillager\storage\SQLiteStorage.class
+dev\insane\memoryvillager\models\PlayerReputation.class
+dev\insane\memoryvillager\managers\DialogueManager.class
+dev\insane\memoryvillager\MemoryVillager.class

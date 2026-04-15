@@ -1,0 +1,19 @@
+name: MemoryVillager
+version: 1.0.0
+main: dev.insane.memoryvillager.MemoryVillager
+api-version: "1.21"
+description: Villagers remember players and give loyalty discounts
+
+commands:
+  villager:
+    description: Villager memory commands
+    usage: /villager <info|name|reset>
+    permission: memoryvillager.use
+
+permissions:
+  memoryvillager.use:
+    description: Allows using MemoryVillager commands
+    default: true
+  memoryvillager.admin:
+    description: Allows resetting villager memory
+    default: op

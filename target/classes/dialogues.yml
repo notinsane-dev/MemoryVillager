@@ -1,0 +1,34 @@
+# MemoryVillager Dialogues
+# Villager dialogue responses based on player reputation
+
+first_meeting:
+  - "Ah, a new face at my shop today."
+  - "Welcome, stranger. What brings you here?"
+  - "Hmm, never seen you around before, have I?"
+  - "A curious wanderer. Interested in my wares?"
+  - "Fresh goods just arrived. Care to browse?"
+  - "Welcome to my humble establishment, traveler."
+
+returning:
+  - "{player}! Good to see you again, friend."
+  - "Ah, {player}! Back for more goods?"
+  - "Welcome back, {player}. Your coin is always welcome."
+  - "{player}, my reliable customer! Come, take a look."
+  - "Splendid to see you again, {player}!"
+  - "{player}! I've been expecting your return, friend."
+
+regular:
+  - "{trades} trades already! You deserve {discount}% off."
+  - "Ah, {trades} purchases! I'm granting you {discount}% discount."
+  - "My finest customer! {trades} trades earn {discount}% savings."
+  - "{trades} times buying here! {discount}% discount, always."
+  - "Loyal patron with {trades} trades! {discount}% off today."
+  - "Here's my best customer! {trades} trades, {discount}% savings."
+
+loyal:
+  - "{player}, {villager_name} is truly honored by your loyalty."
+  - "{player}! You're like family to {villager_name} now."
+  - "{villager_name} treasures your friendship, {player}. Forever grateful."
+  - "Dear {player}, {villager_name} would give you anything."
+  - "{player}, my truest friend. {villager_name} am blessed."
+  - "{villager_name} owes you everything, {player}. My dearest."
