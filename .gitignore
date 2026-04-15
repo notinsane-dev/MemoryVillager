@@ -1,0 +1,35 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+pom.xml.tag
+pom.xml.releaseBackup
+release.properties
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+
+# Runtime/Database
+memory.db
+memory.db-wal
+memory.db-shm
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local
+.env
+local.properties
